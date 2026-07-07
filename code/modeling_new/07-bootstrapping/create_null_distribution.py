@@ -19,5 +19,5 @@ create_null_distribution(hc,
                          id_cols=non_pred_cols,
                          cols_to_shuffle=["hemi"], 
                          output_dir=home / "bs_results",
-                         n=100)
+                         n=10000)
 
